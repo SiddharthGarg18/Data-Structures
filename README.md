@@ -28,3 +28,12 @@ Located in [`Lab_Assignment_4_Queues/`](./Lab_Assignment_4_Queues):
 3. [`q3_interleave_queue.cpp`](./Lab_Assignment_4_Queues/q3_interleave_queue.cpp) — Interleaves the first half of a queue with its second half.
 4. [`q4_first_non_repeating_char.cpp`](./Lab_Assignment_4_Queues/q4_first_non_repeating_char.cpp) — Finds the first non-repeating character at each step in a character stream using a queue.
 5. [`q5_stack_using_queues.cpp`](./Lab_Assignment_4_Queues/q5_stack_using_queues.cpp) — Implements a stack using (a) two queues and (b) one queue.
+
+## Lab Assignment 9: Graphs
+
+Located in [`Lab_Assignment_9_Graphs/`](./Lab_Assignment_9_Graphs):
+
+1. [`q1_bfs.cpp`](./Lab_Assignment_9_Graphs/q1_bfs.cpp) — Breadth First Search (BFS) traversal from a starting vertex.
+2. [`q2_dfs.cpp`](./Lab_Assignment_9_Graphs/q2_dfs.cpp) — Depth First Search (DFS) traversal from a starting vertex.
+3. [`q3_mst_kruskal_prim.cpp`](./Lab_Assignment_9_Graphs/q3_mst_kruskal_prim.cpp) — Minimum Spanning Tree using both Kruskal's (Union-Find) and Prim's (min-heap) algorithms.
+4. [`q4_dijkstra.cpp`](./Lab_Assignment_9_Graphs/q4_dijkstra.cpp) — Dijkstra's shortest path algorithm with distance and path reconstruction.
