@@ -2,6 +2,36 @@
 
 This repository contains C++ implementations for Data Structures lab assignments.
 
+### Compile & Run (Example)
+
+```bash
+g++ -std=c++14 -Wall -Wextra Lab_Assignment_3_Stacks/q1_stack_array_menu.cpp -o q1.exe
+./q1.exe
+```
+
+## Lab Assignment 1: Arrays
+
+Located in [`Lab_Assignment_1_Arrays/`](./Lab_Assignment_1_Arrays):
+
+1. [`q1_array_menu.cpp`](./Lab_Assignment_1_Arrays/q1_array_menu.cpp) — Menu-driven array operations: `CREATE`, `DISPLAY`, `INSERT`, `DELETE`, `LINEAR SEARCH`, `EXIT`.
+2. [`q2_remove_duplicates.cpp`](./Lab_Assignment_1_Arrays/q2_remove_duplicates.cpp) — Removes duplicate elements from an array in place.
+3. [`q3_rotate_array.cpp`](./Lab_Assignment_1_Arrays/q3_rotate_array.cpp) — Rotates a 1-D array left and right by `K` positions.
+4. [`q4_array_and_matrix_ops.cpp`](./Lab_Assignment_1_Arrays/q4_array_and_matrix_ops.cpp) — Reverses an array, multiplies two matrices, and computes matrix transpose.
+5. [`q5_row_column_sum.cpp`](./Lab_Assignment_1_Arrays/q5_row_column_sum.cpp) — Computes sum of every row and every column in a 2-D array.
+
+## Lab Assignment 2: Arrays, Strings & Matrices
+
+Located in [`Lab_Assignment_2_Arrays_Strings_Matrices/`](./Lab_Assignment_2_Arrays_Strings_Matrices):
+
+1. [`q1_binary_search.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q1_binary_search.cpp) — Binary Search `O(log n)` compared with Linear Search `O(n)`.
+2. [`q2_bubble_sort_fixed.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q2_bubble_sort_fixed.cpp) — Bubble Sort on `{64, 34, 25, 12, 22, 11, 90}`.
+3. [`q3_missing_number_sorted.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q3_missing_number_sorted.cpp) — Finds missing number in sorted `1..n` array using linear scan and binary search.
+4. [`q4_string_programs.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q4_string_programs.cpp) — Menu-driven string operations: concatenate, reverse, delete vowels, alphabetical sort, uppercase-to-lowercase.
+5. [`q5_special_matrices.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q5_special_matrices.cpp) — Space-efficient 1-D storage for Diagonal, Tri-diagonal, Lower Triangular, Upper Triangular, and Symmetric matrices.
+6. [`q6_sparse_matrix_triplet.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q6_sparse_matrix_triplet.cpp) — Sparse matrix triplet operations: fast transpose, addition, and multiplication.
+7. [`q7_count_inversions.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q7_count_inversions.cpp) — Counts inversions in an array of `n` real numbers using merge sort.
+8. [`q8_count_distinct_elements.cpp`](./Lab_Assignment_2_Arrays_Strings_Matrices/q8_count_distinct_elements.cpp) — Counts total distinct elements in an array.
+
 ## Lab Assignment 3: Stacks
 
 Located in [`Lab_Assignment_3_Stacks/`](./Lab_Assignment_3_Stacks):
@@ -12,13 +42,6 @@ Located in [`Lab_Assignment_3_Stacks/`](./Lab_Assignment_3_Stacks):
 4. [`q4_infix_to_postfix.cpp`](./Lab_Assignment_3_Stacks/q4_infix_to_postfix.cpp) — Converts an infix expression into a postfix expression using operator precedence and associativity.
 5. [`q5_postfix_evaluation.cpp`](./Lab_Assignment_3_Stacks/q5_postfix_evaluation.cpp) — Evaluates a postfix expression (supports both compact single-digit expressions and space-separated multi-digit tokens).
 
-### Compile & Run (Example)
-
-```bash
-g++ -std=c++14 -Wall -Wextra Lab_Assignment_3_Stacks/q1_stack_array_menu.cpp -o q1.exe
-./q1.exe
-```
-
 ## Lab Assignment 4: Queues
 
 Located in [`Lab_Assignment_4_Queues/`](./Lab_Assignment_4_Queues):
@@ -28,6 +51,15 @@ Located in [`Lab_Assignment_4_Queues/`](./Lab_Assignment_4_Queues):
 3. [`q3_interleave_queue.cpp`](./Lab_Assignment_4_Queues/q3_interleave_queue.cpp) — Interleaves the first half of a queue with its second half.
 4. [`q4_first_non_repeating_char.cpp`](./Lab_Assignment_4_Queues/q4_first_non_repeating_char.cpp) — Finds the first non-repeating character at each step in a character stream using a queue.
 5. [`q5_stack_using_queues.cpp`](./Lab_Assignment_4_Queues/q5_stack_using_queues.cpp) — Implements a stack using (a) two queues and (b) one queue.
+
+## Lab Assignment 5: Single Linked List
+
+Located in [`Lab_Assignment_5_Singly_Linked_List/`](./Lab_Assignment_5_Singly_Linked_List):
+
+1. [`q1_singly_linked_list_menu.cpp`](./Lab_Assignment_5_Singly_Linked_List/q1_singly_linked_list_menu.cpp) — Menu-driven Singly Linked List supporting insertion (beginning, end, after/before node), deletion (beginning, end, specific node), search, and display.
+2. [`q2_count_delete_occurrences.cpp`](./Lab_Assignment_5_Singly_Linked_List/q2_count_delete_occurrences.cpp) — Counts and deletes all occurrences of a given key in a singly linked list.
+3. [`q3_middle_of_linked_list.cpp`](./Lab_Assignment_5_Singly_Linked_List/q3_middle_of_linked_list.cpp) — Finds the middle element of a singly linked list using slow/fast pointers.
+4. [`q4_reverse_linked_list.cpp`](./Lab_Assignment_5_Singly_Linked_List/q4_reverse_linked_list.cpp) — Reverses a singly linked list iteratively.
 
 ## Lab Assignment 6: Doubly and Circular Linked List
 
