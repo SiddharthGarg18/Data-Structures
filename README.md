@@ -18,3 +18,13 @@ Located in [`Lab_Assignment_3_Stacks/`](./Lab_Assignment_3_Stacks):
 g++ -std=c++14 -Wall -Wextra Lab_Assignment_3_Stacks/q1_stack_array_menu.cpp -o q1.exe
 ./q1.exe
 ```
+
+## Lab Assignment 4: Queues
+
+Located in [`Lab_Assignment_4_Queues/`](./Lab_Assignment_4_Queues):
+
+1. [`q1_simple_queue_menu.cpp`](./Lab_Assignment_4_Queues/q1_simple_queue_menu.cpp) — Menu-driven array-based simple queue demonstrating `enqueue()`, `dequeue()`, `isEmpty()`, `isFull()`, `display()`, and `peek()`.
+2. [`q2_circular_queue_menu.cpp`](./Lab_Assignment_4_Queues/q2_circular_queue_menu.cpp) — Menu-driven circular queue demonstrating `enqueue()`, `dequeue()`, `isEmpty()`, `isFull()`, `display()`, and `peek()`.
+3. [`q3_interleave_queue.cpp`](./Lab_Assignment_4_Queues/q3_interleave_queue.cpp) — Interleaves the first half of a queue with its second half.
+4. [`q4_first_non_repeating_char.cpp`](./Lab_Assignment_4_Queues/q4_first_non_repeating_char.cpp) — Finds the first non-repeating character at each step in a character stream using a queue.
+5. [`q5_stack_using_queues.cpp`](./Lab_Assignment_4_Queues/q5_stack_using_queues.cpp) — Implements a stack using (a) two queues and (b) one queue.
